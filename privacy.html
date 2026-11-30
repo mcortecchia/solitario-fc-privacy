@@ -55,17 +55,34 @@
       <li><strong>nome ed e-mail, solo se li hai compilati</strong>. Sono facoltativi, servono <strong>unicamente per ricontattarti</strong> a proposito del messaggio, e restano anche sul dispositivo per precompilare i campi la volta successiva. Puoi cancellarli in qualsiasi momento dal modulo («Cancella nome ed email salvati») oppure scrivendo a <a href="mailto:info@flixdoo.com">info@flixdoo.com</a>: in quel caso li togliamo anche dalle segnalazioni che conserviamo noi, se ancora presenti.</li>
     </ul>
     <p>Non è obbligatorio lasciare nome o e-mail: il messaggio arriva lo stesso. Ti chiediamo di non inserire altri dati personali nel testo o nella schermata.</p>
-    <p>Non usiamo servizi di analisi (analytics), pubblicità, crash reporting o profilazione. Non ci sono kit pubblicitari né sistemi di acquisto in-app con denaro reale nella versione attuale.</p>
+
+    <h3>Notifiche</h3>
+    <p>Solitario FC può inviarti notifiche sul dispositivo (promemoria per il riposo dei giocatori, il forziere settimanale e le nuove carte in rosa). Puoi disattivarle in Impostazioni o dal sistema. Se accetti il permesso, possiamo avvisarti anche quando esce una nuova versione dell’app, tramite un servizio di notifiche push (Firebase Cloud Messaging) su un argomento collettivo, senza associarlo al tuo nome o al tuo account.</p>
+
+    <h3>Statistiche d’uso (facoltative)</h3>
+    <p>Al primo avvio, sull’hub, ti chiediamo se vuoi aiutarci a migliorare l’app. Solo se accetti usiamo Firebase Analytics per capire quante persone giocano e quali eventi di gioco accadono (inizio e fine partita con risultato e divisione, forziere aperto, acquisto stadio, promozione, tutorial completato). Non raccogliamo il tuo nome, l’email, l’identificatore pubblicitario (IDFA/ADID) né altri dati anagrafici. Analytics può usare un identificativo casuale dell’installazione. Puoi accettare o rifiutare in qualsiasi momento da <strong>Impostazioni → Statistiche d’uso</strong>. Finché non accetti, queste statistiche non partono.</p>
+
+    <h3>Segnalazione errori</h3>
+    <p>La segnalazione errori (Firebase Crashlytics) è accesa di default, per correggere i crash: può includere la traccia dell’errore, il modello del dispositivo e la versione del sistema, senza il tuo nome o account. Puoi disattivarla in <strong>Impostazioni → Segnalazione errori</strong>. Non usiamo questi strumenti per pubblicità personalizzata e su iOS non chiediamo il tracciamento App Tracking Transparency.</p>
+
+    <p>Non ci sono pubblicità, kit pubblicitari né sistemi di acquisto in-app con denaro reale nella versione attuale.</p>
 
     <h2>3. Connessione di rete</h2>
     <p>Il gioco in sé resta utilizzabile offline. I caratteri tipografici sono inclusi nell’app e non vengono scaricati da Internet.</p>
     <p>Se usi «Idee e feedback» e sei connesso, l’app invia il messaggio a un server di FLIXDOO ospitato su Cloudflare (Cloudflare Workers). Da lì il contenuto viene conservato come issue nel repository privato del progetto, ospitato da GitHub (Microsoft). GitHub interviene solo come fornitore di hosting di quel repository, secondo la propria informativa.</p>
-    <p>Nella versione Android di rilascio l’app richiede il permesso di accesso a Internet proprio per questa funzione (e per eventuali aggiornamenti futuri online, che verranno descritti qui prima di essere attivati).</p>
+    <p>Le notifiche di nuova versione, le statistiche d’uso (solo se le hai accettate) e la segnalazione errori (se non l’hai disattivata) passano dai servizi Firebase di Google (Firebase Cloud Messaging, Firebase Analytics, Firebase Crashlytics), come descritto al punto 2.</p>
+    <p>Nella versione Android di rilascio l’app richiede il permesso di accesso a Internet proprio per queste funzioni (e per eventuali aggiornamenti futuri online, che verranno descritti qui prima di essere attivati).</p>
     <p>Il sistema operativo o il negozio di app (App Store, Google Play, TestFlight) possono comunque trattare dati secondo le proprie informative, per esempio per l’installazione, gli aggiornamenti o le recensioni. Quell’attività non è sotto il controllo di FLIXDOO.</p>
 
     <h2>4. Condivisione con terzi</h2>
     <p>Non vendiamo i dati della tua carriera e non li condividiamo per marketing. Il salvataggio del gioco non viene inviato ai nostri server.</p>
     <p>I messaggi di feedback, con gli eventuali allegati (schermata e, se l’hai lasciato, log di gioco) e (solo se li hai scritti) nome ed e-mail, sono visibili a FLIXDOO e restano nel repository privato del progetto su GitHub. Non vengono pubblicati. Il salvataggio della carriera non viene inviato.</p>
+    <p>Fornitori che trattano dati per conto di FLIXDOO:</p>
+    <ul>
+      <li><strong>Cloudflare</strong> (Cloudflare Workers): riceve i messaggi di «Idee e feedback» e invia gli avvisi di nuova versione;</li>
+      <li><strong>GitHub</strong> (Microsoft): ospita il repository privato dove sono conservati i messaggi di feedback;</li>
+      <li><strong>Google</strong> (Firebase): Firebase Cloud Messaging per le notifiche push di nuova versione, Firebase Analytics per le statistiche d’uso (solo se le hai accettate) e Firebase Crashlytics per la segnalazione errori (se non l’hai disattivata).</li>
+    </ul>
 
     <h2>5. Conservazione e cancellazione</h2>
     <p>I dati di gioco restano sul tuo dispositivo finché l’app è installata, oppure finché non avvii una nuova carriera. Disinstallando l’app, il salvataggio locale viene rimosso insieme all’app (salvo copie di backup che hai fatto tu). Nome ed e-mail del modulo, se salvati, si cancellano con l’app o dal pulsante «Cancella nome ed email salvati».</p>
@@ -84,9 +101,12 @@
     <div class="en">
       <h2>Privacy policy (English summary)</h2>
       <p><strong>Solitario FC</strong> is published by <strong>FLIXDOO</strong> (Mirco Cortecchia), contact <a href="mailto:info@flixdoo.com">info@flixdoo.com</a>. Last updated: 30 November 2026.</p>
-      <p>The game is single-player and works offline. Your career save (club, squad, seasons, in-game coins and gems, settings) is stored only on your device. There is no account required to play, no analytics, no ads, no crash-reporting service, and no real-money in-app purchases in the current version. Fonts are bundled.</p>
+      <p>The game is single-player and works offline. Your career save (club, squad, seasons, in-game coins and gems, settings) is stored only on your device. There is no account required to play, no ads, and no real-money in-app purchases in the current version. Fonts are bundled.</p>
+      <p><strong>Notifications:</strong> the app can show local notifications (player rest reminders, the weekly chest, new cards in the squad); you can turn them off in Settings or in the system. If you allow notifications, we may also tell you when a new app version is out, via Firebase Cloud Messaging on a shared topic, not linked to your name or account.</p>
+      <p><strong>Usage statistics (opt-in):</strong> on first launch, on the hub, we ask whether you want to help us improve the app. Only if you accept do we use Firebase Analytics to see how many people play and which game events happen (match start and end with result and division, chest opened, stadium purchase, promotion, tutorial completed). We do not collect your name, email, advertising identifier (IDFA/ADID) or other personal details; Analytics may use a random installation identifier. You can change your choice at any time in Settings → Statistiche d’uso; until you accept, these statistics are not collected.</p>
+      <p><strong>Crash reporting:</strong> Firebase Crashlytics is on by default to fix crashes; reports may include the error trace, device model and OS version, without your name or account. You can turn it off in Settings → Segnalazione errori. We do not use these tools for personalised advertising, and on iOS we do not request App Tracking Transparency tracking. Service providers: Cloudflare, GitHub (Microsoft) and Google (Firebase).</p>
       <p>If you choose to use the optional <strong>«Idee e feedback»</strong> (ideas and feedback) feature, the app sends your message, the type of report, technical metadata (app version and build, platform, device model, club level, and the screen you sent it from), and an optional screenshot to a FLIXDOO server hosted on Cloudflare. If the report type is <strong>Problema</strong> (a problem), a toggle <strong>«Allega il log»</strong> appears and is on by default: it attaches the recent game/match log (about the last 200 KB, compressed if needed), after stripping file paths and obvious personal data. You can turn it off. <strong>The career save is never sent.</strong> From the server the submission is stored as an issue in the project’s private GitHub repository (GitHub / Microsoft acts as the hosting provider). <strong>Name and email are optional</strong>, used only to get back to you about your message, stored on the device to pre-fill later, and can be deleted in the form or by emailing us. Please do not include other personal data. You can ask us to delete a submission at <a href="mailto:info@flixdoo.com">info@flixdoo.com</a>.</p>
-      <p>The Android release requests Internet permission so this optional feature can work. App Store, Google Play or the operating system may process data under their own policies when you install or update the app.</p>
+      <p>The Android release requests Internet permission so these features can work. App Store, Google Play or the operating system may process data under their own policies when you install or update the app.</p>
       <p>We do not sell your save data. We do not knowingly collect personal data from children under 13. For questions or GDPR requests, write to <a href="mailto:info@flixdoo.com">info@flixdoo.com</a>.</p>
     </div>
   </main>
