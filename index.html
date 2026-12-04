@@ -32,7 +32,7 @@
     </div>
   </header>
   <main>
-    <p class="meta">Ultimo aggiornamento: 2 dicembre 2026</p>
+    <p class="meta">Ultimo aggiornamento: 5 dicembre 2026</p>
     <p>Questa informativa descrive come l’app <strong>Solitario FC</strong> tratta i dati. L’editore è <strong>FLIXDOO</strong> (Mirco Cortecchia). Per qualsiasi domanda: <a href="mailto:info@flixdoo.com">info@flixdoo.com</a>.</p>
 
     <h2>1. Cosa fa l’app</h2>
@@ -60,10 +60,56 @@
     <p>Solitario FC può inviarti notifiche sul dispositivo (promemoria per il riposo dei giocatori, il forziere settimanale e le nuove carte in rosa). Puoi disattivarle in Impostazioni o dal sistema. Se accetti il permesso, possiamo avvisarti anche quando esce una nuova versione dell’app, tramite un servizio di notifiche push (Firebase Cloud Messaging) su un argomento collettivo, senza associarlo al tuo nome o al tuo account.</p>
 
     <h3>Statistiche d’uso (facoltative)</h3>
-    <p>Al primo avvio, sull’hub, ti chiediamo se vuoi aiutarci a migliorare l’app. Solo se accetti usiamo Firebase Analytics per capire quante persone giocano e quali eventi di gioco accadono (nuova carriera, inizio e fine partita con risultato, divisione, livello di difficoltà e stagione, bustina aperta con il suo tipo, forziere aperto, acquisto stadio, promozione, tutorial completato). Per capire come procede il gioco registriamo anche tre valori numerici associati all’installazione: livello di difficoltà, divisione e stagione. Non raccogliamo il tuo nome, l’email, l’identificatore pubblicitario (IDFA/ADID) né altri dati anagrafici. Analytics può usare un identificativo casuale dell’installazione. Puoi accettare o rifiutare in qualsiasi momento da <strong>Impostazioni → Statistiche d’uso</strong>. Finché non accetti, queste statistiche non partono.</p>
+    <p>Al primo avvio, sull’hub, ti chiediamo se vuoi aiutarci a migliorare l’app. Solo se accetti usiamo Firebase Analytics per capire quante persone giocano e quali eventi di gioco accadono (nuova carriera, inizio e fine partita con risultato, divisione, livello di difficoltà e stagione, bustina aperta con il suo tipo, forziere aperto, acquisto stadio, promozione, tutorial completato). Per capire come si bilancia il gioco, a fine partita registriamo anche giornata, livello e fascia della partita, forza della tua squadra e dell’avversaria, esito, durata e se era in casa o in coppa: gli stessi numeri, senza alcun dato personale e senza un identificativo, vengono salvati anche su un server di FLIXDOO su Cloudflare, solo se hai accettato le statistiche. Per capire come procede il gioco registriamo anche tre valori numerici associati all’installazione: livello di difficoltà, divisione e stagione. Non raccogliamo il tuo nome, l’email, l’identificatore pubblicitario (IDFA/ADID) né altri dati anagrafici. Analytics può usare un identificativo casuale dell’installazione. Puoi accettare o rifiutare in qualsiasi momento da <strong>Impostazioni → Statistiche d’uso</strong>. Finché non accetti, queste statistiche non partono.</p>
 
     <h3>Segnalazione errori</h3>
     <p>La segnalazione errori (Firebase Crashlytics) è accesa di default, per correggere i crash: può includere la traccia dell’errore, il modello del dispositivo e la versione del sistema, senza il tuo nome o account. Puoi disattivarla in <strong>Impostazioni → Segnalazione errori</strong>. Non usiamo questi strumenti per pubblicità personalizzata e su iOS non chiediamo il tracciamento App Tracking Transparency.</p>
+
+    <h3>Leghe degli Amici</h3>
+    <p>Solitario FC ti permette di creare leghe private con i tuoi amici o di entrarci con un codice o un invito. Per farle funzionare trattiamo questi dati:</p>
+    <p><strong>Cosa trattiamo</strong></p>
+    <ul>
+      <li><strong>Il tuo flixdooID</strong> (il codice anonimo del tuo profilo di gioco), per sapere in quali leghe sei.</li>
+      <li><strong>Nome e stemma della tua squadra</strong>, che gli altri membri della lega vedono in classifica, nella cronaca e nell’albo d’oro.</li>
+      <li><strong>Il nome e lo stemma della lega</strong> che crei.</li>
+      <li><strong>I risultati delle tue partite in questa stagione</strong> (punti, partite giocate, vittorie, pareggi, sconfitte), per calcolare la classifica della lega, i nastrini settimanali e la coppa di fine stagione.</li>
+      <li><strong>Gli inviti</strong> che mandi e ricevi (chi ha invitato chi e se l’invito è stato accettato). Se blocchi qualcuno, ce lo ricordiamo per non mostrarti più i suoi inviti.</li>
+      <li><strong>Le segnalazioni</strong> di nomi offensivi che fai o ricevi, per poterle controllare.</li>
+      <li><strong>Se attivi gli avvisi a gioco chiuso:</strong> un codice tecnico del tuo telefono per le notifiche (fornito da Apple o Google), collegato al tuo flixdooID. Serve solo per avvisarti quando qualcuno ti invita, ti supera in classifica o finisce la stagione.</li>
+    </ul>
+    <p><strong>Cosa NON facciamo</strong></p>
+    <ul>
+      <li>Non chiediamo e non mostriamo nome, email, numero di telefono o rubrica.</li>
+      <li>Gli altri membri non vedono il tuo flixdooID: vedono solo il nome e lo stemma della tua squadra.</li>
+      <li>Non c’è una chat e non leggiamo altro dal tuo telefono.</li>
+      <li>Non vendiamo né cediamo questi dati a nessuno. Le notifiche passano dal servizio Firebase Cloud Messaging di Google, che riceve solo il codice del telefono e il testo dell’avviso.</li>
+    </ul>
+    <p><strong>Perché (base giuridica)</strong></p>
+    <ul>
+      <li>Per darti il servizio che hai chiesto entrando in una lega (esecuzione del servizio).</li>
+      <li>Per gli avvisi a gioco chiuso: il tuo consenso, che dai attivando l’interruttore e puoi ritirare in ogni momento spegnendolo nella scheda AMICI o nelle impostazioni del telefono.</li>
+    </ul>
+    <p><strong>Per quanto tempo</strong></p>
+    <ul>
+      <li>Finché sei in una lega. Se esci o vieni tolto, il tuo nome resta solo nei risultati delle stagioni passate (albo d’oro e podi) di quella lega.</li>
+      <li>Il codice del telefono per le notifiche viene cancellato quando spegni gli avvisi, quando il telefono non è più valido o quando cancelli i tuoi dati.</li>
+      <li>Inviti e cronaca: al massimo 90 giorni.</li>
+    </ul>
+    <p><strong>Dove</strong></p>
+    <ul>
+      <li>Su server Cloudflare, con database nell’Unione Europea.</li>
+    </ul>
+    <p><strong>I tuoi diritti</strong></p>
+    <ul>
+      <li>Puoi uscire da qualsiasi lega in ogni momento.</li>
+      <li>Puoi spegnere gli inviti e gli avvisi a gioco chiuso.</li>
+      <li>Con «Elimina i miei dati» nelle impostazioni del gioco eliminiamo il tuo flixdooID dalle leghe, gli inviti, le preferenze e il collegamento col telefono; se eri Presidente, la fascia passa a un altro membro.</li>
+      <li>Per qualsiasi richiesta (accesso, correzione, cancellazione, opposizione) puoi scriverci a <a href="mailto:info@flixdoo.com">info@flixdoo.com</a>, e hai diritto a fare reclamo al Garante per la protezione dei dati personali.</li>
+    </ul>
+    <p><strong>Età</strong></p>
+    <ul>
+      <li>Le Leghe degli Amici non mostrano dati personali reali; per gli avvisi a gioco chiuso valgono le stesse regole di età già indicate per le notifiche del gioco.</li>
+    </ul>
 
     <p>Non ci sono pubblicità, kit pubblicitari né sistemi di acquisto in-app con denaro reale nella versione attuale.</p>
 
@@ -100,14 +146,15 @@
     <hr>
     <div class="en">
       <h2>Privacy policy (English summary)</h2>
-      <p><strong>Solitario FC</strong> is published by <strong>FLIXDOO</strong> (Mirco Cortecchia), contact <a href="mailto:info@flixdoo.com">info@flixdoo.com</a>. Last updated: 2 December 2026.</p>
+      <p><strong>Solitario FC</strong> is published by <strong>FLIXDOO</strong> (Mirco Cortecchia), contact <a href="mailto:info@flixdoo.com">info@flixdoo.com</a>. Last updated: 5 December 2026.</p>
       <p>The game is single-player and works offline. Your career save (club, squad, seasons, in-game coins and gems, settings) is stored only on your device. There is no account required to play, no ads, and no real-money in-app purchases in the current version. Fonts are bundled.</p>
       <p><strong>Notifications:</strong> the app can show local notifications (player rest reminders, the weekly chest, new cards in the squad); you can turn them off in Settings or in the system. If you allow notifications, we may also tell you when a new app version is out, via Firebase Cloud Messaging on a shared topic, not linked to your name or account.</p>
-      <p><strong>Usage statistics (opt-in):</strong> on first launch, on the hub, we ask whether you want to help us improve the app. Only if you accept do we use Firebase Analytics to see how many people play and which game events happen (new career, match start and end with result, division, difficulty level and season, pack opened with its type, chest opened, stadium purchase, promotion, tutorial completed). To understand how the game progresses we also record three numeric values tied to the installation: difficulty level, division and season. We do not collect your name, email, advertising identifier (IDFA/ADID) or other personal details; Analytics may use a random installation identifier. You can change your choice at any time in Settings → Statistiche d’uso; until you accept, these statistics are not collected.</p>
+      <p><strong>Usage statistics (opt-in):</strong> on first launch, on the hub, we ask whether you want to help us improve the app. Only if you accept do we use Firebase Analytics to see how many people play and which game events happen (new career, match start and end with result, division, difficulty level and season, pack opened with its type, chest opened, stadium purchase, promotion, tutorial completed). To balance the game, at the end of each match we also record the matchday, level and rating band of the match, your squad’s and the opponent’s strength, the result, the duration and whether it was a home or cup match: the same numbers, with no personal data and no identifier, are also stored on a FLIXDOO server on Cloudflare, only if you accepted usage statistics. To understand how the game progresses we also record three numeric values tied to the installation: difficulty level, division and season. We do not collect your name, email, advertising identifier (IDFA/ADID) or other personal details; Analytics may use a random installation identifier. You can change your choice at any time in Settings → Statistiche d’uso; until you accept, these statistics are not collected.</p>
       <p><strong>Crash reporting:</strong> Firebase Crashlytics is on by default to fix crashes; reports may include the error trace, device model and OS version, without your name or account. You can turn it off in Settings → Segnalazione errori. We do not use these tools for personalised advertising, and on iOS we do not request App Tracking Transparency tracking. Service providers: Cloudflare, GitHub (Microsoft) and Google (Firebase).</p>
       <p>If you choose to use the optional <strong>«Idee e feedback»</strong> (ideas and feedback) feature, the app sends your message, the type of report, technical metadata (app version and build, platform, device model, club level, and the screen you sent it from), and an optional screenshot to a FLIXDOO server hosted on Cloudflare. If the report type is <strong>Problema</strong> (a problem), a toggle <strong>«Allega il log»</strong> appears and is on by default: it attaches the recent game/match log (about the last 200 KB, compressed if needed), after stripping file paths and obvious personal data. You can turn it off. <strong>The career save is never sent.</strong> From the server the submission is stored as an issue in the project’s private GitHub repository (GitHub / Microsoft acts as the hosting provider). <strong>Name and email are optional</strong>, used only to get back to you about your message, stored on the device to pre-fill later, and can be deleted in the form or by emailing us. Please do not include other personal data. You can ask us to delete a submission at <a href="mailto:info@flixdoo.com">info@flixdoo.com</a>.</p>
       <p>The Android release requests Internet permission so these features can work. App Store, Google Play or the operating system may process data under their own policies when you install or update the app.</p>
       <p>We do not sell your save data. We do not knowingly collect personal data from children under 13. For questions or GDPR requests, write to <a href="mailto:info@flixdoo.com">info@flixdoo.com</a>.</p>
+      <p><strong>Friends Leagues:</strong> you can create or join private leagues with friends (by code or invite). We process your anonymous flixdooID, your team name and crest (visible to league members, never your flixdooID), the league name and crest, your season match results, invites and blocks, name reports and, only if you turn on closed-game alerts, a device push token (Apple/Google) linked to your flixdooID, sent through Firebase Cloud Messaging. No chat, no contacts, no real names. Invites and the league chronicle are kept for at most 90 days; the push token is deleted when you turn alerts off or delete your data. Data is stored on Cloudflare with an EU database. You can leave any league, turn off invites and alerts, and “Elimina i miei dati” in Settings removes you from all leagues.</p>
     </div>
   </main>
   <footer>
